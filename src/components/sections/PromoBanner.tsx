@@ -16,8 +16,19 @@ export function PromoBanner() {
           initial={{ opacity: 0, y: 16 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-gradient-to-r from-forest-dark via-forest to-forest-light p-6 sm:p-8 md:p-10"
+          className="relative overflow-hidden rounded-2xl sm:rounded-3xl min-h-[140px] sm:min-h-[160px]"
         >
+          {/* Background Image */}
+          <div className="absolute inset-0">
+            <img
+              src="/images/hero-2.png"
+              alt="Premium outdoor kitchen"
+              className="w-full h-full object-cover"
+              loading="lazy"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-forest-dark/90 via-forest/85 to-forest-light/80" />
+          </div>
+
           {/* Background Pattern */}
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
             <div className="absolute -top-20 -right-20 w-60 sm:w-80 h-60 sm:h-80 bg-white/[0.06] rounded-full" />
@@ -25,7 +36,7 @@ export function PromoBanner() {
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-white/[0.02] rounded-full" />
           </div>
 
-          <div className="relative flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-6">
+          <div className="relative flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-6 p-6 sm:p-8 md:p-10">
             <div className="flex items-start gap-3 sm:gap-4 text-center sm:text-left">
               <div className="w-11 h-11 sm:w-13 sm:h-13 bg-white/15 rounded-xl flex items-center justify-center shrink-0">
                 <Gift className="w-5 h-5 sm:w-6 sm:h-6 text-white" />

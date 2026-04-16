@@ -64,7 +64,7 @@ export function Experience() {
             >
               <div className="relative rounded-2xl overflow-hidden shadow-2xl shadow-black/[0.08]">
                 <img
-                  src="/images/experience.png"
+                  src="/images/experience-new.png"
                   alt="NXT LVL Landscape craftsmanship"
                   className="w-full aspect-[4/3] object-cover"
                 />
