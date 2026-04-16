@@ -46,7 +46,7 @@ export function Navbar() {
       >
         <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 lg:h-[72px] flex items-center justify-between">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-2 sm:gap-3 group z-10">
+          <a href="/" className="flex items-center gap-2 sm:gap-3 group z-10">
             <div className="w-8 h-8 sm:w-9 sm:h-9 bg-primary rounded-lg flex items-center justify-center transition-all duration-300 group-hover:scale-105 group-hover:shadow-lg">
               <span className="text-primary-foreground font-bold text-[10px] sm:text-xs tracking-tight">NXT</span>
             </div>

@@ -1,7 +1,7 @@
 'use client'
 
 import { motion, AnimatePresence } from 'framer-motion'
-import { useState, useEffect, useCallback } from 'react'
+import { useState, useEffect, useCallback, useSyncExternalStore } from 'react'
 import { Button } from '@/components/ui/button'
 import { ArrowRight, Play } from 'lucide-react'
 
@@ -30,11 +30,11 @@ const headlineWords = ['Your', 'Outdoor', 'Space.', 'Elevated.']
 
 export function Hero() {
   const [currentSlide, setCurrentSlide] = useState(0)
-  const [mounted, setMounted] = useState(false)
-
-  useEffect(() => {
-    setMounted(true)
-  }, [])
+  const mounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  )
 
   const nextSlide = useCallback(() => {
     setCurrentSlide((prev) => (prev + 1) % heroSlides.length)
