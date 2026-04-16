@@ -169,7 +169,7 @@ export function Hero() {
             size="lg"
             className="w-full sm:w-auto bg-white text-primary hover:bg-white/90 rounded-full px-7 sm:px-8 h-12 sm:h-[52px] text-sm sm:text-[15px] font-semibold shadow-2xl shadow-black/25 transition-all duration-300 hover:shadow-black/35 hover:scale-[1.02] group"
           >
-            <a href="#planner" className="gap-2">
+            <a href="/#planner" className="gap-2">
               Get Your Free Estimate
               <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-0.5" />
             </a>
@@ -180,7 +180,7 @@ export function Hero() {
             size="lg"
             className="w-full sm:w-auto text-white/85 hover:text-white hover:bg-white/10 rounded-full px-7 sm:px-8 h-12 sm:h-[52px] text-sm sm:text-[15px] font-medium gap-2.5 transition-all duration-300"
           >
-            <a href="#gallery">
+            <a href="/#gallery">
               <Play size={14} className="fill-current" />
               View Our Work
             </a>

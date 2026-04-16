@@ -59,7 +59,7 @@ export function CTA() {
               size="lg"
               className="w-full sm:w-auto bg-white text-primary hover:bg-white/90 rounded-full px-7 sm:px-9 h-12 sm:h-[54px] text-sm sm:text-[15px] font-semibold shadow-2xl shadow-black/30 transition-all duration-300 hover:scale-[1.02] group"
             >
-              <a href="#planner" className="gap-2">
+              <a href="/#planner" className="gap-2">
                 Get Your Free Estimate
                 <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-0.5" />
               </a>

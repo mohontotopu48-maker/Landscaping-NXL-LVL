@@ -6,11 +6,11 @@ import { Menu, X, Phone } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
 
 const navLinks = [
-  { label: 'Services', href: '#services' },
-  { label: 'Process', href: '#process' },
-  { label: 'Gallery', href: '#gallery' },
-  { label: 'About', href: '#experience' },
-  { label: 'Contact', href: '#planner' },
+  { label: 'Services', href: '/#services' },
+  { label: 'Process', href: '/#process' },
+  { label: 'Gallery', href: '/#gallery' },
+  { label: 'About', href: '/#experience' },
+  { label: 'Contact', href: '/#planner' },
 ]
 
 export function Navbar() {
@@ -91,7 +91,7 @@ export function Navbar() {
                 asChild
                 className="bg-forest hover:bg-forest-light text-white rounded-full px-5 xl:px-6 h-9 text-[13px] font-medium transition-all duration-300 hover:shadow-lg hover:shadow-forest/25"
               >
-                <a href="#planner">Free Estimate</a>
+                <a href="/#planner">Free Estimate</a>
               </Button>
             </div>
           </div>
@@ -156,7 +156,7 @@ export function Navbar() {
                   asChild
                   className="bg-forest hover:bg-forest-light text-white rounded-full px-8 h-12 text-sm font-medium w-64"
                 >
-                  <a href="#planner" onClick={() => setIsMobileMenuOpen(false)}>Get Free Estimate</a>
+                  <a href="/#planner" onClick={() => setIsMobileMenuOpen(false)}>Get Free Estimate</a>
                 </Button>
                 <a
                   href="tel:+15551234567"

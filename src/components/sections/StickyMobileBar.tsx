@@ -37,7 +37,7 @@ export function StickyMobileBar() {
             Call Now — (555) 123-4567
           </a>
           <a
-            href="#planner"
+            href="/#planner"
             className="flex-1 flex items-center justify-center gap-2 bg-secondary hover:bg-secondary/80 text-foreground rounded-xl h-11 text-sm font-semibold transition-colors"
           >
             Free Estimate

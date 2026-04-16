@@ -59,7 +59,7 @@ export function PromoBanner() {
               asChild
               className="w-full sm:w-auto bg-white text-forest hover:bg-white/90 rounded-full px-6 sm:px-8 h-11 sm:h-12 font-semibold shrink-0 shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-[1.02] group"
             >
-              <a href="#planner" className="gap-2">
+              <a href="/#planner" className="gap-2">
                 Claim Offer
                 <ArrowRight size={14} className="transition-transform duration-300 group-hover:translate-x-0.5" />
               </a>

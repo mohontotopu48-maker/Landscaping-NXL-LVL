@@ -168,3 +168,41 @@ Stage Summary:
 - CTA section now has cinematic background image with overlay
 - PromoBanner now has subtle background image behind gradient
 - All changes verified working, page returns 200
+---
+Task ID: 2
+Agent: Main Agent
+Task: Full website recheck — images, pages, links, APIs
+
+Work Log:
+- VLM verified all 15 active images are landscaping-related (100% pass rate):
+  - hero-1.png: Luxurious outdoor patio with seating ✅
+  - hero-2.png: Outdoor kitchen with pergola and stone fireplace ✅
+  - hero-3.png: Modern house with paved driveway and landscaping ✅
+  - gallery-pavers.png: Paved walkway leading to house ✅
+  - gallery-retaining.png: Multi-tiered stone retaining wall ✅
+  - gallery-lighting.png: Nighttime outdoor space with pathway lights ✅
+  - gallery-concrete.png: Outdoor patio with stone-tiled surface ✅
+  - gallery-pool.png: Swimming pool with lush landscaping ✅
+  - gallery-craftsmanship.png: Worker placing stone pavers ✅
+  - gallery-fullbuild.png: Before-and-after backyard transformation ✅
+  - experience-new.png: Two men with stone fire pit ✅
+  - service-pavers.png: Stone patio with outdoor furniture ✅
+  - service-concrete.png: Modern home with patterned stone driveway ✅
+  - service-retaining.png: Tiered stone retaining walls ✅
+  - service-lighting.png: Luxurious home with curved stone pathway ✅
+- Deleted orphaned images: hero.png, experience.png (saved 400KB)
+- Created missing Privacy Policy page (/privacy) — full professional legal content
+- Created missing Terms of Service page (/terms) — full professional legal content
+- Created missing Chat API route (/api/chat) — rule-based chatbot with 12+ topic responses
+- Fixed ALL internal links to use absolute paths (/#hash instead of #hash)
+  - Updated: Navbar, Hero, CTA, PromoBanner, StickyMobileBar, Footer
+- Verified zero remaining relative hash links across all section components
+- Full verification: 3 pages (200), 2 APIs (POST 200), 15 images (200), logo.svg (200)
+
+Stage Summary:
+- ALL 15 images verified as landscaping/hardscaping/outdoor living related
+- 2 missing pages created (Privacy, Terms)
+- 1 missing API created (Chat)
+- ALL navigation links fixed to absolute paths
+- Zero lint errors in source code (only Prisma generated files)
+- Complete website audit passed — all systems working
