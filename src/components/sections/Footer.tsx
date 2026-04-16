@@ -2,21 +2,14 @@
 
 import { Phone, Mail, MapPin, Instagram, ArrowUp } from 'lucide-react'
 import { motion } from 'framer-motion'
+import { services } from '@/lib/services-data'
 
-const footerLinks = {
-  services: [
-    { label: 'Pavers & Patios', href: '#services' },
-    { label: 'Concrete Design', href: '#services' },
-    { label: 'Retaining Walls', href: '#services' },
-    { label: 'Landscape Lighting', href: '#services' },
-  ],
-  company: [
-    { label: 'About Us', href: '#experience' },
-    { label: 'Our Process', href: '#process' },
-    { label: 'Project Gallery', href: '#gallery' },
-    { label: 'Free Estimate', href: '#planner' },
-  ],
-}
+const companyLinks = [
+  { label: 'About Us', href: '/#experience' },
+  { label: 'Our Process', href: '/#process' },
+  { label: 'Project Gallery', href: '/#gallery' },
+  { label: 'Free Estimate', href: '/#planner' },
+]
 
 export function Footer() {
   const scrollToTop = () => {
@@ -60,13 +53,13 @@ export function Footer() {
           <div>
             <h4 className="text-[11px] font-semibold tracking-[0.1em] uppercase mb-3">Services</h4>
             <ul className="space-y-0.5">
-              {footerLinks.services.map((link) => (
-                <li key={link.label}>
+              {services.map((service) => (
+                <li key={service.slug}>
                   <a
-                    href={link.href}
+                    href={`/services/${service.slug}`}
                     className="block text-xs sm:text-[13px] text-muted-foreground hover:text-foreground transition-colors duration-200 py-1.5 -my-0.5"
                   >
-                    {link.label}
+                    {service.title}
                   </a>
                 </li>
               ))}
@@ -77,7 +70,7 @@ export function Footer() {
           <div>
             <h4 className="text-[11px] font-semibold tracking-[0.1em] uppercase mb-3">Company</h4>
             <ul className="space-y-0.5">
-              {footerLinks.company.map((link) => (
+              {companyLinks.map((link) => (
                 <li key={link.label}>
                   <a
                     href={link.href}
