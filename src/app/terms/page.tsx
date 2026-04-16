@@ -143,8 +143,8 @@ export default function TermsOfService() {
               <p className="mb-3">For questions about these Terms of Service, please contact us:</p>
               <div className="bg-secondary/50 rounded-xl p-5 text-sm space-y-1.5">
                 <p><strong className="text-foreground">NXT LVL Landscape</strong></p>
-                <p>Email: <a href="mailto:info@nxtlvllandscape.com" className="text-forest hover:underline">info@nxtlvllandscape.com</a></p>
-                <p>Phone: <a href="tel:+15551234567" className="text-forest hover:underline">(555) 123-4567</a></p>
+                <p>Email: <a href="mailto:nxtlvllandscape@gmail.com" className="text-forest hover:underline">nxtlvllandscape@gmail.com</a></p>
+                <p>Phone: <a href="tel:+16577209054" className="text-forest hover:underline">(657) 720-9054</a></p>
               </div>
             </section>
           </div>

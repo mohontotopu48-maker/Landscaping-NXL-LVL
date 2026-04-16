@@ -39,7 +39,7 @@ export function Footer() {
               Founded by Joseph & Jose Henriquez.
             </p>
             <a
-              href="https://instagram.com/nxt.lvl.landscape"
+              href="https://www.instagram.com/nxt_lvl_landscapes/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-muted-foreground hover:text-pink-500 transition-colors text-xs py-2"
@@ -87,13 +87,13 @@ export function Footer() {
           <div className="col-span-2 sm:col-span-1">
             <h4 className="text-[11px] font-semibold tracking-[0.1em] uppercase mb-3">Contact</h4>
             <div className="space-y-2">
-              <a href="tel:+15551234567" className="flex items-center gap-2 text-xs sm:text-[13px] text-muted-foreground hover:text-foreground transition-colors py-1.5">
+              <a href="tel:+16577209054" className="flex items-center gap-2 text-xs sm:text-[13px] text-muted-foreground hover:text-foreground transition-colors py-1.5">
                 <Phone size={14} className="shrink-0" />
-                (555) 123-4567
+                (657) 720-9054
               </a>
-              <a href="mailto:info@nxtlvllandscape.com" className="flex items-center gap-2 text-xs sm:text-[13px] text-muted-foreground hover:text-foreground transition-colors py-1.5">
+              <a href="mailto:nxtlvllandscape@gmail.com" className="flex items-center gap-2 text-xs sm:text-[13px] text-muted-foreground hover:text-foreground transition-colors py-1.5">
                 <Mail size={14} className="shrink-0" />
-                info@nxtlvllandscape.com
+                nxtlvllandscape@gmail.com
               </a>
               <span className="flex items-start gap-2 text-xs sm:text-[13px] text-muted-foreground py-1.5">
                 <MapPin size={14} className="mt-0.5 shrink-0" />

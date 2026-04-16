@@ -79,13 +79,13 @@ export function Navbar() {
             ))}
             <div className="ml-3 flex items-center gap-2">
               <a
-                href="tel:+15551234567"
+                href="tel:+16577209054"
                 className={`px-3 py-2 text-[13px] font-medium transition-all duration-300 rounded-lg flex items-center gap-1.5 ${
                   isScrolled ? 'text-muted-foreground hover:text-foreground' : 'text-white/70 hover:text-white'
                 }`}
               >
                 <Phone size={13} />
-                (555) 123-4567
+                (657) 720-9054
               </a>
               <Button
                 asChild
@@ -99,7 +99,7 @@ export function Navbar() {
           {/* Mobile: CTA + Toggle */}
           <div className="flex lg:hidden items-center gap-2">
             <a
-              href="tel:+15551234567"
+            href="tel:+16577209054"
               className={`w-10 h-10 flex items-center justify-center rounded-full transition-all duration-300 ${
                 isScrolled
                   ? 'bg-forest/5 text-forest hover:bg-forest/10'
@@ -159,11 +159,11 @@ export function Navbar() {
                   <a href="/#planner" onClick={() => setIsMobileMenuOpen(false)}>Get Free Estimate</a>
                 </Button>
                 <a
-                  href="tel:+15551234567"
+                  href="tel:+16577209054"
                   className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors text-sm"
                 >
                   <Phone size={16} />
-                  (555) 123-4567
+                  (657) 720-9054
                 </a>
               </motion.div>
             </div>

@@ -298,7 +298,7 @@ export function ProjectPlanner() {
                       value={selections.phone}
                       onChange={(e) => setSelections({ ...selections, phone: e.target.value })}
                       className="w-full px-3.5 sm:px-4 py-3 sm:py-3.5 rounded-xl border border-border bg-white text-sm text-foreground placeholder:text-muted-foreground/40 focus:outline-none focus:ring-2 focus:ring-forest/20 focus:border-forest/40 transition-all"
-                      placeholder="(555) 123-4567"
+                      placeholder="(657) 720-9054"
                     />
                   </div>
                 </div>

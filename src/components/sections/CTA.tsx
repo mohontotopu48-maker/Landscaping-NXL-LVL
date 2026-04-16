@@ -70,7 +70,7 @@ export function CTA() {
               size="lg"
               className="w-full sm:w-auto border-white/20 text-white hover:bg-white/10 hover:text-white rounded-full px-7 sm:px-9 h-12 sm:h-[54px] text-sm sm:text-[15px] font-medium gap-2 transition-all duration-300 backdrop-blur-sm"
             >
-              <a href="tel:+15551234567">
+              <a href="tel:+16577209054">
                 <Phone size={16} />
                 Call Us Now
               </a>
@@ -96,14 +96,14 @@ export function CTA() {
 
           {/* Contact Info */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 text-[11px] sm:text-xs text-white/35">
-            <a href="mailto:info@nxtlvllandscape.com" className="flex items-center gap-1.5 hover:text-white/60 transition-colors">
+            <a href="mailto:nxtlvllandscape@gmail.com" className="flex items-center gap-1.5 hover:text-white/60 transition-colors">
               <Mail size={13} />
-              info@nxtlvllandscape.com
+              nxtlvllandscape@gmail.com
             </a>
             <div className="hidden sm:block w-px h-3 bg-white/15" />
-            <a href="tel:+15551234567" className="flex items-center gap-1.5 hover:text-white/60 transition-colors">
+            <a href="tel:+16577209054" className="flex items-center gap-1.5 hover:text-white/60 transition-colors">
               <Phone size={13} />
-              (555) 123-4567
+              (657) 720-9054
             </a>
           </div>
         </motion.div>

@@ -389,9 +389,9 @@ function CTASection() {
                   size="lg"
                   className="border-white/30 text-white hover:bg-white/10 rounded-full px-8 h-12 text-sm font-medium transition-all duration-300 w-full sm:w-auto"
                 >
-                  <a href="tel:+15551234567" className="flex items-center justify-center gap-2">
+                  <a href="tel:+16577209054" className="flex items-center justify-center gap-2">
                     <Phone size={16} />
-                    (555) 123-4567
+                    (657) 720-9054
                   </a>
                 </Button>
               </div>
